@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Database xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Name="brambora">
+  <Skald>
+    <Gameplay Name="kingdomcomerefined">
+      <Nodes>
+        <Function Name="explorer_learned" PositionX="-400" PositionY="0" MethodName="wh::rpgmodule::HasScriptPerk" DeclaringType="wh::rpgmodule">
+          <Asset Name="Soul" Alias="player" />
+          <Constant Name="ScriptPerk" Value="" />
+        </Function>
+        <POIDiscoveryStatusChangedTrigger Name="poi_template" PositionX="0" PositionY="0">
+          <Constant Name="POIType" Value="" />
+          <Edge From="explorer_learned.bool" To="IsActive" />
+        </POIDiscoveryStatusChangedTrigger>
+        <IfFunction Name="check_exploration_buff" PositionX="300" PositionY="0" MethodName="wh::rpgmodule::BuffTagCheck" DeclaringType="wh::rpgmodule">
+          <Asset Name="Souls" Alias="player" />
+          <Constant Name="BuffTag" Value="" />
+        </IfFunction>
+        <Function Name="apply_exploration_buff" PositionX="600" PositionY="0" MethodName="wh::rpgmodule::AddBuff" DeclaringType="wh::rpgmodule">
+          <Asset Name="Souls" Alias="player" />
+          <Constant Name="Buff" Value="" />
+          <Constant Name="ParentPerk" Value="" />
+          <Edge From="check_exploration_buff.False" To="Exec" />
+        </Function>
+      </Nodes>
+    </Gameplay>
+  </Skald>
+</Database>

@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Table>
+  <Row><Cell>perk_the_hammer_and_the_anvil_desc</Cell><Cell></Cell><Cell>Каждый раз, когда ты в ближнем бою наносишь полностью подготовленный удар тяжелым оружием, он выходит на 7,5% сильнее.</Cell></Row>
+  <Row><Cell>perk_heartseeker_ii_desc</Cell><Cell></Cell><Cell>Попадая цели в грудь, ты наносишь в общей сложности на 25% больше урона. То же справедливо и при выстреле в спину.</Cell></Row>
+  <Row><Cell>perk_creative_soul_desc</Cell><Cell></Cell><Cell>Твоя энергия будет медленно восполняться, пока ты занимаешься алхимией, заточкой, кузнечным делом или играешь в кости. Пока ты варишь снадобья, сытость не уменьшается.</Cell></Row>
+  <Row><Cell>perk_enthusiast_desc</Cell><Cell></Cell><Cell>Пока ты варишь снадобья, сытость не уменьшается.</Cell></Row>
+  <Row><Cell>perk_vanguard_desc</Cell><Cell></Cell><Cell>Блоки щитом тратят на 20% меньше выносливости.</Cell></Row>
+  <Row><Cell>perk_plizivej_prizrak_desc</Cell><Cell></Cell><Cell>Когда ты крадешься, твое передвижение ускоряется на 10%.</Cell></Row>
+  <Row><Cell>perk_plizivej_prizrak_ii_desc</Cell><Cell></Cell><Cell>При передвижении крадучись (в приседе) твои движения на 20% быстрее.</Cell></Row>
+  <Row><Cell>perk_runaway_boy_desc</Cell><Cell></Cell><Cell>При спринте ты бежишь на 15% быстрее.</Cell></Row>
+  <Row><Cell>perk_battle_cry_desc</Cell><Cell></Cell><Cell>Если во время боя использовать боевой клич, ты нанесешь врагам на 5% больше урона. Эффект держится 20 секунд.</Cell></Row>
+  <Row><Cell>perk_battle_cry_ii_desc</Cell><Cell></Cell><Cell>Если во время боя использовать боевой клич, ты нанесешь врагам на 10% больше урона. Эффект держится 20 секунд.</Cell></Row>
+  <Row><Cell>perk_razor_sharp_desc</Cell><Cell></Cell><Cell>Если ты заточил оружие на точильном камне до 98% и более, такое оружие получает бонусный эффект, который повышает режущий урон на 5%. Эффект держится до тех пор, пока состояние оружия не снизится ниже 75%.</Cell></Row>
+  <Row><Cell>perk_sevenleague_desc</Cell><Cell></Cell><Cell>В сапогах, которые ты починил сам, спринт расходует на 10% меньше выносливости.</Cell></Row>
+  <Row><Cell>perk_sevenleague_ii_desc</Cell><Cell></Cell><Cell>В сапогах, которые ты починил сам, спринт расходует на 20% меньше выносливости.</Cell></Row>
+  <Row><Cell>perk_opilecke_stesti_desc</Cell><Cell></Cell><Cell>Пока ты в позитивной фазе опьянения, ты получаешь бонус до +3 к навыку воровства.</Cell></Row>
+  <Row><Cell>perk_heavy_duty_desc</Cell><Cell></Cell><Cell>Пока ты в позитивной фазе опьянения, ты постепенно получаешь до +3 к навыку Ремесло.</Cell></Row>
+  <Row><Cell>perk_pub_brawler_desc</Cell><Cell></Cell><Cell>Пока ты в позитивной фазе опьянения, ты получаешь бонус до +3 к навыку боя без оружия.</Cell></Row>
+  <Row><Cell>perk_defender_desc</Cell><Cell></Cell><Cell>В бою Барбос станет выносливее и будет получать на 25% меньше урона от противников.</Cell></Row>
+  <Row><Cell>perk_ghillie_suit_desc</Cell><Cell></Cell><Cell>Покуда ты находишься в лесу, твой запах делается вдвое слабее, выносливость восстанавливается на 5% быстрее, сила, живучесть и ловкость увеличиваются на 1, а навык скрытности – на 2.</Cell></Row>
+  <Row><Cell>perk_ghillie_suit_ii_desc</Cell><Cell></Cell><Cell>Ты по лесу передвигаешься будто сам лесной дух. Твоя выносливость восстанавливается на 10% быстрее, твои сила и ловкость повышаются на 2, а скрытность на 3. Остальные эффекты сохраняются.</Cell></Row>
+  <Row><Cell>perk_train_hard_fight_easy_desc</Cell><Cell></Cell><Cell>Для оружия ближнего боя требуется на 1 ед. силы меньше.</Cell></Row>
+  <Row><Cell>perk_train_hard_fight_easy_ii_desc</Cell><Cell></Cell><Cell>Для любого оружия требуется на 2 ед. силы меньше.</Cell></Row>
+  <Row><Cell>perk_deft_hands_desc</Cell><Cell></Cell><Cell>Для оружия ближнего боя требуется на 1 ед. ловкости меньше.</Cell></Row>
+  <Row><Cell>perk_deft_hands_ii_desc</Cell><Cell></Cell><Cell>Для любого оружия требуется на 2 ед. ловкости меньше.</Cell></Row>
+  <Row><Cell>perk_memorable_desc</Cell><Cell></Cell><Cell>Ты получаешь на 10% больше репутации. Молва о твоих делах, худых или добрых, распространяется на 20% слабее между разными группами людей и на 20% меньшее расстояние.</Cell></Row>
+  <Row><Cell>perk_charlatan_desc</Cell><Cell></Cell><Cell>Ты можешь продавать свои снадобья на 10% дороже.</Cell></Row>
+  <Row><Cell>perk_balanced_diet_desc</Cell><Cell></Cell><Cell>Ежели ты не переедаешь, не пьянствуешь, но и не голодаешь 24 игровых часа подряд, твоя выносливость восстанавливается на 10% быстрее, и ты получаешь на 10% больше опыта к живучести. Стоит хоть раз переесть, напиться или поголодать, как эффект теряется, и умение надо активировать заново.</Cell></Row>
+  <Row><Cell>buff_balanced_diet_desc</Cell><Cell></Cell><Cell>Ты целые сутки удачно избегал голода, обжорства и пьянства. И благодаря такому образу жизни получаешь на 10% больше опыта к живучести, а твоя выносливость восстанавливается на 10% быстрее.</Cell></Row>
+  <Row><Cell>perk_hranicarsky_beh_desc</Cell><Cell></Cell><Cell>После 6 секунд спринта твоя выносливость на короткое время станет восстанавливаться значительно быстрее. Если после этого ты замедлишься, то быстро восстановишь силы и продолжишь бег.</Cell></Row>
+  <Row><Cell>perk_kaminka_desc</Cell><Cell></Cell><Cell>Когда спишь на природе, собака тебя согревает. Если послушный Барбос рядом, твоя энергия восстанавливается на 20% быстрее.</Cell></Row>
+  <Row><Cell>perk_sedlar_desc</Cell><Cell></Cell><Cell>Ремонт с набором сапожника будет на 20% эффективнее. К тому же твоя лошадь сможет нести на 20% больше груза.</Cell></Row>
+  <Row><Cell>perk_cmuchal_desc</Cell><Cell></Cell><Cell>Барбос может на большем расстоянии унюхать врагов и вообще любые неприятности. Так легче избежать засады и прочих напастей во время быстрого перехода. Вне боя Барбос может тихо гавкнуть и предупредить тебя о близкой угрозе.</Cell></Row>
+  <Row><Cell>perk_contemplative_desc</Cell><Cell></Cell><Cell>Пока ты не двигаешься, твоя энергия расходуется на 50% медленнее, а сытость уменьшается на 25% медленнее.</Cell></Row>
+  <Row><Cell>perk_revenant_desc</Cell><Cell></Cell><Cell>Твое здоровье постепенно восстанавливается до 35. Действие прекращается, пока ты сражаешься или истекаешь кровью.</Cell></Row>
+  <Row><Cell>perk_revenant_ii_desc</Cell><Cell></Cell><Cell>Твое здоровье непрерывно восстанавливается вплоть до 60 единиц. Эффект не действует, если ты находишься в бою или истекаешь кровью.</Cell></Row>
+  <Row><Cell>perk_enhancing_mixture_desc</Cell><Cell></Cell><Cell>Когда ты пьян, любое снадобье помимо своего обычного действия будет тебя немного исцелять. Чем сильнее ты пьян, тем сильнее будет целительное действие (в благотворной стадии пьянства), но не превысит 10 очков здоровья.</Cell></Row>
+  <Row><Cell>perk_arm_of_beowulf_desc</Cell><Cell></Cell><Cell>Ты можешь рубиться, держа длинный меч в одной руке, а в другой – щит или факел. Само собой, длинным мечом можно достать противника издалека, но и удары таким увесистым оружием будут выходить на 30% медленнее и будут стоить на 20% больше выносливости. Ты сможешь проводить связки только для короткого меча, а для длинного не сможешь.</Cell></Row>
+  <Row><Cell>buff_one_hand_longsword_desc</Cell><Cell></Cell><Cell>Даже такому силачу, как ты, непросто удержать одной рукой длинный меч. Как следствие, атаки таким мечом получаются на 30% медленнее, а выносливости тратится на 20% больше.</Cell></Row>
+  <Row><Cell>buff_bard_potion_desc</Cell><Cell></Cell><Cell>Повышает красноречие на 1 и увеличивает количество получаемого опыта на 3%.</Cell></Row>
+  <Row><Cell>buff_bard_potion_2_desc</Cell><Cell></Cell><Cell>Повышает красноречие на 2, повышает скорость чтения и увеличивает количество получаемого опыта на 6%.</Cell></Row>
+  <Row><Cell>buff_bard_potion_3_desc</Cell><Cell></Cell><Cell>Повышает красноречие на 3, повышает скорость чтения и увеличивает количество получаемого опыта на 9%.</Cell></Row>
+  <Row><Cell>buff_bard_potion_4_desc</Cell><Cell></Cell><Cell>Повышает красноречие на 5, повышает скорость чтения и увеличивает количество получаемого опыта на 15%.</Cell></Row>
+  <Row><Cell>perk_flower_power_desc</Cell><Cell></Cell><Cell>Если в твоей суме более 30 свежих или сушеных трав (не испорченных), ты получаешь на 10% больше опыта к красноречию.</Cell></Row>
+  <Row><Cell>buff_flower_power_desc</Cell><Cell></Cell><Cell>Ты носишь с собой множество трав, которые источают на редкость приятный аромат. Ты получаешь на 10% больше опыта к красноречию.</Cell></Row>
+  <Row><Cell>perk_they_will_never_know_desc</Cell><Cell></Cell><Cell>При попадании в цель, которая о тебе ни сном ни духом, ты наносишь на 33&amp;nbsp;% больше урона.</Cell></Row>
+  <Row><Cell>perk_trustworthypartner_desc</Cell><Cell></Cell><Cell>Теперь риск попасться при сбыте краденого гораздо ниже.</Cell></Row>
+  <Row><Cell>perk_cistota_pul_zdravi_desc</Cell><Cell></Cell><Cell>Если ляжешь спать чистым, то за время сна на 25% быстрее исцелишься.</Cell></Row>
+  <Row><Cell>perk_eagle_eye_desc</Cell><Cell></Cell><Cell>Когда целишься из лука или арбалета, время замедляется вдвое. Эффект держится 3 секунды или пока ты не выстрелишь.</Cell></Row>
+  <Row><Cell>perk_one_shot_at_glory_desc</Cell><Cell></Cell><Cell>Если убьешь врага из дальнобойного оружия, то следующий выстрел в течение 16 секунд нанесет на 30% больше урона.</Cell></Row>
+  <Row><Cell>buff_one_shot_at_glory_desc</Cell><Cell></Cell><Cell>Ты убил врага выстрелом, и теперь следующий выстрел в течение 16 секунд нанесет на 30% больше урона.</Cell></Row>
+  <Row><Cell>perk_discoverer_desc</Cell><Cell></Cell><Cell>Открыв новое любопытное место, ты получаешь на 10% больше опыта в течение 24 игровых часов. Другие открытия до конца действия этого эффекта не продлевают его.</Cell></Row>
+  <Row><Cell>kcr_exploration_desc</Cell><Cell></Cell><Cell>После открытия нового любопытного места ты получаешь на 10% больше опыта в течение 24 игровых часов.</Cell></Row>
+  <Row><Cell>buff_artemisia_desc</Cell><Cell></Cell><Cell>Повышает силу на 3. Действует 1 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_artemisia</Cell><Cell></Cell><Cell>Повышает силу на 3. Действует 1 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_artemisia_2_desc</Cell><Cell></Cell><Cell>Повышает силу на 3. Нападение и защита расходуют на 10% меньше выносливости. Действует 90 сек.</Cell></Row>
+  <Row><Cell>ui_in_potion_artemisia_medium</Cell><Cell></Cell><Cell>Повышает силу на 3. Нападение и защита расходуют на 10% меньше выносливости. Действует 90 сек. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_artemisia_3_desc</Cell><Cell></Cell><Cell>Повышает силу на 3. Нападение и защита расходуют на 15% меньше выносливости. Действует 2 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_artemisia_high</Cell><Cell></Cell><Cell>Повышает силу на 3. Нападение и защита расходуют на 15% меньше выносливости. Действует 2 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_artemisia_4_desc</Cell><Cell></Cell><Cell>Повышает силу на 3. Нападение и защита расходуют на 25% меньше выносливости. Действует 3 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_artemisia_best</Cell><Cell></Cell><Cell>Повышает силу на 3. Нападение и защита расходуют на 25% меньше выносливости. Действует 3 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_bowmans_brew_desc</Cell><Cell></Cell><Cell>Повышает навык стрельбы на 3. Действует 2 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_bowmanBrew</Cell><Cell></Cell><Cell>Повышает навык стрельбы на 3. Действует 2 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_bowmans_brew_2_desc</Cell><Cell></Cell><Cell>Повышает навык стрельбы на 3. При прицеливании выносливость расходуется на 10% медленнее. Действует 3 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_bowmanBrew_medium</Cell><Cell></Cell><Cell>Повышает навык стрельбы на 3. При прицеливании выносливость расходуется на 10% медленнее. Действует 3 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_bowmans_brew_3_desc</Cell><Cell></Cell><Cell>Повышает навык стрельбы на 3. При прицеливании выносливость расходуется на 20% медленнее. Действует 4 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_bowmanBrew_high</Cell><Cell></Cell><Cell>Повышает навык стрельбы на 3. При прицеливании выносливость расходуется на 20% медленнее. Действует 4 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_bowmans_brew_4_desc</Cell><Cell></Cell><Cell>Повышает навык стрельбы на 3. При прицеливании выносливость расходуется на 30% медленнее. Действует 5 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_bowmanBrew_best</Cell><Cell></Cell><Cell>Повышает навык стрельбы на 3. При прицеливании выносливость расходуется на 30% медленнее. Действует 5 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_embrocation_potion_desc</Cell><Cell></Cell><Cell>Повышает ловкость на 3. Действует 90 сек.</Cell></Row>
+  <Row><Cell>ui_in_potion_embrocation</Cell><Cell></Cell><Cell>Повышает ловкость на 3. Действует 90 сек. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_embrocation_potion_2_desc</Cell><Cell></Cell><Cell>Повышает ловкость на 3. Спринт расходует на 10% меньше выносливости. Действует 2 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_embrocation_medium</Cell><Cell></Cell><Cell>Повышает ловкость на 3. Спринт расходует на 10% меньше выносливости. Действует 2 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_embrocation_potion_3_desc</Cell><Cell></Cell><Cell>Повышает ловкость на 3. Спринт расходует на 15% меньше выносливости. Действует 150 сек.</Cell></Row>
+  <Row><Cell>ui_in_potion_embrocation_high</Cell><Cell></Cell><Cell>Повышает ловкость на 3. Спринт расходует на 15% меньше выносливости. Действует 150 сек. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_embrocation_potion_4_desc</Cell><Cell></Cell><Cell>Повышает ловкость на 3. Спринт расходует на 25% меньше выносливости. Действует 3 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_embrocation_best</Cell><Cell></Cell><Cell>Повышает ловкость на 3. Спринт расходует на 25% меньше выносливости. Действует 3 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_stamina_potion_desc</Cell><Cell></Cell><Cell>Повышает максимальную выносливость на 10%. Действует 1 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_stamina</Cell><Cell></Cell><Cell>Повышает максимальную выносливость на 10%. Действует 1 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_stamina_potion_2_desc</Cell><Cell></Cell><Cell>Повышает максимальную выносливость на 15%. Действует 90 сек.</Cell></Row>
+  <Row><Cell>ui_in_potion_stamina_medium</Cell><Cell></Cell><Cell>Повышает максимальную выносливость на 15%. Действует 90 сек. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_stamina_potion_3_desc</Cell><Cell></Cell><Cell>Повышает максимальную выносливость на 20%. Выносливость восстанавливается на 10% быстрее. Действует 2 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_stamina_high</Cell><Cell></Cell><Cell>Повышает максимальную выносливость на 20%. Выносливость восстанавливается на 10% быстрее. Действует 2 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_stamina_potion_4_desc</Cell><Cell></Cell><Cell>Повышает максимальную выносливость на 30%. Выносливость восстанавливается на 15% быстрее. Действует 3 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_stamina_best</Cell><Cell></Cell><Cell>Повышает максимальную выносливость на 30%. Выносливость восстанавливается на 15% быстрее. Действует 3 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_vitality_potion_desc</Cell><Cell></Cell><Cell>При попаданиях ты теряешь на 10% меньше здоровья и выносливости. Урон от падения снижен на 5%. Действует 1 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_aquaVitalis</Cell><Cell></Cell><Cell>При попаданиях ты теряешь на 10% меньше здоровья и выносливости. Урон от падения снижен на 5%. Действует 1 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_vitality_potion_2_desc</Cell><Cell></Cell><Cell>При попаданиях ты теряешь на 15% меньше здоровья и выносливости. Урон от падения снижен на 10%. Замедляет кровотечение. Действует 90 сек.</Cell></Row>
+  <Row><Cell>ui_in_potion_aquaVitalis_medium</Cell><Cell></Cell><Cell>При попаданиях ты теряешь на 15% меньше здоровья и выносливости. Урон от падения снижен на 10%. Замедляет кровотечение. Действует 90 сек. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_vitality_potion_3_desc</Cell><Cell></Cell><Cell>При попаданиях ты теряешь на 20% меньше здоровья и выносливости. Урон от падения снижен на 15%. Замедляет кровотечение. Действует 2 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_aquaVitalis_high</Cell><Cell></Cell><Cell>При попаданиях ты теряешь на 20% меньше здоровья и выносливости. Урон от падения снижен на 15%. Замедляет кровотечение. Действует 2 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_vitality_potion_4_desc</Cell><Cell></Cell><Cell>При попаданиях ты теряешь на 30% меньше здоровья и выносливости. Урон от падения снижен на 20%. Замедляет кровотечение. Действует 3 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_aquaVitalis_best</Cell><Cell></Cell><Cell>При попаданиях ты теряешь на 30% меньше здоровья и выносливости. Урон от падения снижен на 20%. Замедляет кровотечение. Действует 3 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_painkiller_desc</Cell><Cell></Cell><Cell>Ослабляет эффект от ранений и на 15% уменьшает снижение максимальной выносливости при потере здоровья. Действует 1 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_painkiller</Cell><Cell></Cell><Cell>Ослабляет эффект от ранений и на 15% уменьшает снижение максимальной выносливости при потере здоровья. Действует 1 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_painkiller_2_desc</Cell><Cell></Cell><Cell>Ослабляет эффект от ранений и на 25% уменьшает снижение максимальной выносливости при потере здоровья. Действует 90 сек.</Cell></Row>
+  <Row><Cell>ui_in_potion_painkiller_2</Cell><Cell></Cell><Cell>Ослабляет эффект от ранений и на 25% уменьшает снижение максимальной выносливости при потере здоровья. Действует 90 сек. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_painkiller_3_desc</Cell><Cell></Cell><Cell>Ослабляет эффект от ранений и на 35% уменьшает снижение максимальной выносливости при потере здоровья. Действует 2 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_painkiller_3</Cell><Cell></Cell><Cell>Ослабляет эффект от ранений и на 35% уменьшает снижение максимальной выносливости при потере здоровья. Действует 2 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_painkiller_4_desc</Cell><Cell></Cell><Cell>Ослабляет эффект от ранений и на 50% уменьшает снижение максимальной выносливости при потере здоровья. Действует 3 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_painkiller_4</Cell><Cell></Cell><Cell>Ослабляет эффект от ранений и на 50% уменьшает снижение максимальной выносливости при потере здоровья. Действует 3 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_padfoot_potion_desc</Cell><Cell></Cell><Cell>Повышает ремесло и воровство на 1. Действует 30 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_padfoot</Cell><Cell></Cell><Cell>Повышает ремесло и воровство на 1. Действует 30 мин.</Cell></Row>
+  <Row><Cell>buff_padfoot_potion_2_desc</Cell><Cell></Cell><Cell>Повышает ремесло и воровство на 2. Действует 40 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_padfoot_2</Cell><Cell></Cell><Cell>Повышает ремесло и воровство на 2. Действует 40 мин.</Cell></Row>
+  <Row><Cell>buff_padfoot_potion_3_desc</Cell><Cell></Cell><Cell>Повышает ремесло и воровство на 3. Действует 50 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_padfoot_3</Cell><Cell></Cell><Cell>Повышает ремесло и воровство на 3. Действует 50 мин.</Cell></Row>
+  <Row><Cell>buff_padfoot_potion_4_desc</Cell><Cell></Cell><Cell>Повышает ремесло и воровство на 5. Действует 60 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_padfoot_4</Cell><Cell></Cell><Cell>Повышает ремесло и воровство на 5. Действует 60 мин.</Cell></Row>
+  <Row><Cell>buff_horseman_potion_desc</Cell><Cell></Cell><Cell>Повышает навыки верховой езды и обращения с собаками на 1. Животные будут меньше тебя замечать. Действует 30 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_aesop</Cell><Cell></Cell><Cell>Повышает навыки верховой езды и обращения с собаками на 1. Животные будут меньше тебя замечать. Действует 30 мин.</Cell></Row>
+  <Row><Cell>buff_horseman_potion_2_desc</Cell><Cell></Cell><Cell>Повышает навыки верховой езды и обращения с собаками на 2. Животные будут меньше тебя замечать. Действует 45 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_aesop_medium</Cell><Cell></Cell><Cell>Повышает навыки верховой езды и обращения с собаками на 2. Животные будут меньше тебя замечать. Действует 45 мин.</Cell></Row>
+  <Row><Cell>buff_horseman_potion_3_desc</Cell><Cell></Cell><Cell>Повышает навыки верховой езды и обращения с собаками на 3. Животные будут меньше тебя замечать. Действует 50 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_aesop_high</Cell><Cell></Cell><Cell>Повышает навыки верховой езды и обращения с собаками на 3. Животные будут меньше тебя замечать. Действует 50 мин.</Cell></Row>
+  <Row><Cell>buff_horseman_potion_4_desc</Cell><Cell></Cell><Cell>Повышает навыки верховой езды и обращения с собаками на 5. Животные будут меньше тебя замечать. Действует 60 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_aesop_best</Cell><Cell></Cell><Cell>Повышает навыки верховой езды и обращения с собаками на 5. Животные будут меньше тебя замечать. Действует 60 мин.</Cell></Row>
+  <Row><Cell>potion_antiInflammatoryPotion_desc</Cell><Cell></Cell><Cell>Повышает ловкость и силу на 1. Действует 30 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiIflammatoryPotion</Cell><Cell></Cell><Cell>Повышает ловкость и силу на 1. Действует 30 мин.</Cell></Row>
+  <Row><Cell>potion_antiInflammatoryPotion_2_desc</Cell><Cell></Cell><Cell>Повышает ловкость и силу на 2. Действует 40 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiIflammatoryPotion_medium</Cell><Cell></Cell><Cell>Повышает ловкость и силу на 2. Действует 40 мин.</Cell></Row>
+  <Row><Cell>potion_antiInflammatoryPotion_3_desc</Cell><Cell></Cell><Cell>Повышает ловкость и силу на 2. Ты получаешь на 5% больше опыта обеих характеристик. Действует 50 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiIflammatoryPotion_high</Cell><Cell></Cell><Cell>Повышает ловкость и силу на 2. Ты получаешь на 5% больше опыта обеих характеристик. Действует 50 мин.</Cell></Row>
+  <Row><Cell>potion_antiInflammatoryPotion_4_desc</Cell><Cell></Cell><Cell>Повышает ловкость и силу на 3. Ты получаешь на 15% больше опыта обеих характеристик. Действует 60 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiIflammatoryPotion_best</Cell><Cell></Cell><Cell>Повышает ловкость и силу на 3. Ты получаешь на 15% больше опыта обеих характеристик. Действует 60 мин.</Cell></Row>
+  <Row><Cell>buff_potion_maliruvLek_potion_desc</Cell><Cell></Cell><Cell>Успокаивает пугающие мысли и угрожающие голоса. Постепенно восстанавливает 50 здоровья за 3 минуты. Повышает живучесть на 3.</Cell></Row>
+  <Row><Cell>ui_in_maliruvLek_potion</Cell><Cell></Cell><Cell>Успокаивает пугающие мысли и угрожающие голоса. Постепенно восстанавливает 50 здоровья за 3 минуты. Повышает живучесть на 3. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_potion_maliruvLek_potion_2_desc</Cell><Cell></Cell><Cell>Успокаивает пугающие мысли и угрожающие голоса. Постепенно восстанавливает 50 здоровья за 3 минуты. Повышает живучесть на 3.</Cell></Row>
+  <Row><Cell>ui_in_maliruvLek_potion_medium</Cell><Cell></Cell><Cell>Успокаивает пугающие мысли и угрожающие голоса. Постепенно восстанавливает 50 здоровья за 3 минуты. Повышает живучесть на 3. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_potion_maliruvLek_potion_3_desc</Cell><Cell></Cell><Cell>Успокаивает пугающие мысли и угрожающие голоса. Постепенно восстанавливает 75 здоровья за 3 минуты. Повышает живучесть на 3.</Cell></Row>
+  <Row><Cell>ui_in_maliruvLek_potion_high</Cell><Cell></Cell><Cell>Успокаивает пугающие мысли и угрожающие голоса. Постепенно восстанавливает 75 здоровья за 3 минуты. Повышает живучесть на 3. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_potion_maliruvLek_potion_4_desc</Cell><Cell></Cell><Cell>Успокаивает пугающие мысли и угрожающие голоса. Постепенно восстанавливает 75 здоровья за 3 минуты. Повышает живучесть на 3. Неблокированные удары отнимают на 10% меньше выносливости.</Cell></Row>
+  <Row><Cell>ui_in_maliruvLek_potion_best</Cell><Cell></Cell><Cell>Успокаивает пугающие мысли и угрожающие голоса. Постепенно восстанавливает 75 здоровья за 3 минуты. Повышает живучесть на 3. Неблокированные удары отнимают на 10% меньше выносливости. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_potion_antiPlaguePotion_desc</Cell><Cell></Cell><Cell>Повышает живучесть на 3, целебные снадобья лечат на 10% быстрее. Действует 1 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiPlaguePotion</Cell><Cell></Cell><Cell>Повышает живучесть на 3, целебные снадобья лечат на 10% быстрее. Действует 1 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_potion_antiPlaguePotion_2_desc</Cell><Cell></Cell><Cell>Повышает живучесть на 3, целебные снадобья лечат на 20% быстрее. Действует 90 сек.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiPlaguePotion_medium</Cell><Cell></Cell><Cell>Повышает живучесть на 3, целебные снадобья лечат на 20% быстрее. Действует 90 сек. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_potion_antiPlaguePotion_3_desc</Cell><Cell></Cell><Cell>Повышает живучесть на 3, целебные снадобья лечат на 30% быстрее. Ты получаешь на 8% больше опыта живучести. Действует 2 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiPlaguePotion_high</Cell><Cell></Cell><Cell>Повышает живучесть на 3, целебные снадобья лечат на 30% быстрее. Ты получаешь на 8% больше опыта живучести. Действует 2 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>buff_potion_antiPlaguePotion_4_desc</Cell><Cell></Cell><Cell>Повышает живучесть на 3, целебные снадобья лечат на 40% быстрее. Ты получаешь на 15% больше опыта живучести. Действует 3 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiPlaguePotion_best</Cell><Cell></Cell><Cell>Повышает живучесть на 3, целебные снадобья лечат на 40% быстрее. Ты получаешь на 15% больше опыта живучести. Действует 3 мин. Содержит алкоголь.</Cell></Row>
+  <Row><Cell>ui_in_potion_insomnia</Cell><Cell></Cell><Cell>Энергия расходуется на 3% медленнее. Действует 30 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_insomnia_medium</Cell><Cell></Cell><Cell>Энергия расходуется на 4% медленнее. Действует 45 мин.</Cell></Row>
+  <Row><Cell>buff_insomia_potion_3_desc</Cell><Cell></Cell><Cell>Энергия расходуется на 5% медленнее. Действует 60 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_insomnia_high</Cell><Cell></Cell><Cell>Энергия расходуется на 5% медленнее. Действует 60 мин.</Cell></Row>
+  <Row><Cell>buff_insomia_potion_4_desc</Cell><Cell></Cell><Cell>Энергия расходуется на 10% медленнее. Действует 90 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_insomnia_best</Cell><Cell></Cell><Cell>Энергия расходуется на 10% медленнее. Действует 90 мин.</Cell></Row>
+  <Row><Cell>recipe_potion_energy_usage</Cell><Cell></Cell><Cell>Позволяет уставать медленнее. Чем лучше качество, тем сильнее эффект.</Cell></Row>
+  <Row><Cell>ui_in_recipe_energyPotion</Cell><Cell></Cell><Cell>Замедляет усталость. Чем лучше качество, тем сильнее эффект.</Cell></Row>
+  <Row><Cell>buff_savegame_2_desc</Cell><Cell></Cell><Cell>Восстанавливает 10 очков здоровья.</Cell></Row>
+  <Row><Cell>buff_savegame_3_desc</Cell><Cell></Cell><Cell>Восстанавливает 20 очков здоровья.</Cell></Row>
+  <Row><Cell>buff_savegame_4_desc</Cell><Cell></Cell><Cell>Восстанавливает 30 очков здоровья.</Cell></Row>
+  <Row><Cell>ui_in_potion_saviourSchnapps</Cell><Cell></Cell><Cell>Сохраняет игру и вызывает сильное опьянение.</Cell></Row>
+  <Row><Cell>ui_in_potion_saviourSchnapps_2</Cell><Cell></Cell><Cell>Сохраняет игру, восстанавливает 10 очков здоровья и вызывает опьянение.</Cell></Row>
+  <Row><Cell>ui_in_potion_saviourSchnapps_3</Cell><Cell></Cell><Cell>Сохраняет игру, восстанавливает 20 очков здоровья и вызывает лёгкое опьянение.</Cell></Row>
+  <Row><Cell>ui_in_potion_saviourSchnapps_4</Cell><Cell></Cell><Cell>Сохраняет игру, восстанавливает 30 очков здоровья и вызывает лёгкое опьянение.</Cell></Row>
+  <Row><Cell>recipe_potion_saviourSchnapps_usage</Cell><Cell></Cell><Cell>Сохраняет игру. Чем лучше качество, тем больше восстанавливает здоровья и тем слабее опьянение.</Cell></Row>
+  <Row><Cell>ui_in_recipe_savePotion</Cell><Cell></Cell><Cell>Сохраняет игру. Чем лучше качество, тем больше восстанавливает здоровья и тем слабее опьянение.</Cell></Row>
+  <Row><Cell>buff_nighthawk_potion_desc</Cell><Cell></Cell><Cell>Ты лучше видишь в темноте. Зрение повышается на 5%. Действует 20 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_nighthawk</Cell><Cell></Cell><Cell>Ты лучше видишь в темноте. Зрение повышается на 5%. Действует 20 мин.</Cell></Row>
+  <Row><Cell>buff_nighthawk_potion_2_desc</Cell><Cell></Cell><Cell>Ты лучше видишь в темноте. Зрение повышается на 10%. Энергия расходуется на 5% медленнее. Скорость передвижения повышается на 2%. Действует 20 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_nighthawk_2</Cell><Cell></Cell><Cell>Ты лучше видишь в темноте. Зрение повышается на 10%. Энергия расходуется на 5% медленнее. Скорость передвижения повышается на 2%. Действует 20 мин.</Cell></Row>
+  <Row><Cell>buff_nighthawk_potion_3_desc</Cell><Cell></Cell><Cell>Ты лучше видишь в темноте. Зрение повышается на 15%. Энергия расходуется на 8% медленнее. Скорость передвижения повышается на 3%. Действует 20 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_nighthawk_3</Cell><Cell></Cell><Cell>Ты лучше видишь в темноте. Зрение повышается на 15%. Энергия расходуется на 8% медленнее. Скорость передвижения повышается на 3%. Действует 20 мин.</Cell></Row>
+  <Row><Cell>buff_nighthawk_potion_4_desc</Cell><Cell></Cell><Cell>Ты лучше видишь в темноте. Зрение повышается на 20%. Энергия расходуется на 10% медленнее. Скорость передвижения повышается на 5%. Действует 20 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_nighthawk_4</Cell><Cell></Cell><Cell>Ты лучше видишь в темноте. Зрение повышается на 20%. Энергия расходуется на 10% медленнее. Скорость передвижения повышается на 5%. Действует 20 мин.</Cell></Row>
+  <Row><Cell>buff_chamomile_decoction_desc</Cell><Cell></Cell><Cell>Во сне ты исцеляешься на 5% быстрее. Действует 48 мин.</Cell></Row>
+  <Row><Cell>ui_in_chamomile_decoction</Cell><Cell></Cell><Cell>Во сне ты исцеляешься на 5% быстрее. Действует 48 мин.</Cell></Row>
+  <Row><Cell>buff_chamomile_decoction_2_desc</Cell><Cell></Cell><Cell>Во сне ты исцеляешься на 10% быстрее. Действует 60 мин.</Cell></Row>
+  <Row><Cell>ui_in_chamomile_decoction_medium</Cell><Cell></Cell><Cell>Во сне ты исцеляешься на 10% быстрее. Действует 60 мин.</Cell></Row>
+  <Row><Cell>buff_chamomile_decoction_3_desc</Cell><Cell></Cell><Cell>Во сне ты исцеляешься на 15% быстрее. Энергия во сне восстанавливается на 10% быстрее. Действует 75 мин.</Cell></Row>
+  <Row><Cell>ui_in_chamomile_decoction_high</Cell><Cell></Cell><Cell>Во сне ты исцеляешься на 15% быстрее. Энергия во сне восстанавливается на 10% быстрее. Действует 75 мин.</Cell></Row>
+  <Row><Cell>buff_chamomile_decoction_4_desc</Cell><Cell></Cell><Cell>Во сне ты исцеляешься на 20% быстрее. Энергия во сне восстанавливается на 15% быстрее. Действует 90 мин.</Cell></Row>
+  <Row><Cell>ui_in_chamomile_decoction_best</Cell><Cell></Cell><Cell>Во сне ты исцеляешься на 20% быстрее. Энергия во сне восстанавливается на 15% быстрее. Действует 90 мин.</Cell></Row>
+  <Row><Cell>buff_antidote_desc</Cell><Cell></Cell><Cell>Снижает сытость на 10 и исцеляет от пищевого отравления.</Cell></Row>
+  <Row><Cell>ui_in_potion_antidote</Cell><Cell></Cell><Cell>Снижает сытость на 10 и исцеляет от пищевого отравления.</Cell></Row>
+  <Row><Cell>buff_antidote_2_desc</Cell><Cell></Cell><Cell>Снижает сытость на 15 и исцеляет от пищевого отравления. Повышает живучесть на 1. Действует 30 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_antidote_medium</Cell><Cell></Cell><Cell>Снижает сытость на 15 и исцеляет от пищевого отравления. Повышает живучесть на 1. Действует 30 мин.</Cell></Row>
+  <Row><Cell>buff_antidote_3_desc</Cell><Cell></Cell><Cell>Снижает сытость на 20 и исцеляет от любого отравления. Повышает живучесть на 2. Действует 45 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_antidote_high</Cell><Cell></Cell><Cell>Снижает сытость на 20 и исцеляет от любого отравления. Повышает живучесть на 2. Действует 45 мин.</Cell></Row>
+  <Row><Cell>buff_antidote_4_desc</Cell><Cell></Cell><Cell>Снижает сытость на 25 и исцеляет от любого отравления. Повышает живучесть на 3. Действует 60 мин.</Cell></Row>
+  <Row><Cell>ui_in_potion_antidote_best</Cell><Cell></Cell><Cell>Снижает сытость на 25 и исцеляет от любого отравления. Повышает живучесть на 3. Действует 60 мин.</Cell></Row>
+  <Row><Cell>buff_hair_o_dog_potion_desc</Cell><Cell></Cell><Cell>Уменьшает опьянение.</Cell></Row>
+  <Row><Cell>ui_in_potion_hair_o_dog</Cell><Cell></Cell><Cell>Уменьшает опьянение.</Cell></Row>
+  <Row><Cell>buff_hair_o_dog_potion_2_desc</Cell><Cell></Cell><Cell>Уменьшает опьянение. Снимает похмелье.</Cell></Row>
+  <Row><Cell>ui_in_potion_hair_o_dog_medium</Cell><Cell></Cell><Cell>Уменьшает опьянение. Снимает похмелье.</Cell></Row>
+  <Row><Cell>buff_hair_o_dog_potion_3_desc</Cell><Cell></Cell><Cell>Уменьшает опьянение. Снимает похмелье.</Cell></Row>
+  <Row><Cell>ui_in_potion_hair_o_dog_high</Cell><Cell></Cell><Cell>Уменьшает опьянение. Снимает похмелье.</Cell></Row>
+  <Row><Cell>buff_hair_o_dog_potion_4_desc</Cell><Cell></Cell><Cell>Уменьшает опьянение. Снимает похмелье. На 30 минут подавляет последствия пьянства.</Cell></Row>
+  <Row><Cell>ui_in_potion_hair_o_dog_best</Cell><Cell></Cell><Cell>Уменьшает опьянение. Снимает похмелье. На 30 минут подавляет последствия пьянства.</Cell></Row>
+  <Row><Cell>buff_bane_poiton_desc</Cell><Cell></Cell><Cell>Уменьшает здоровье на 35 за 60 сек.</Cell></Row>
+  <Row><Cell>kcr_bane_weak_desc</Cell><Cell></Cell><Cell>Уменьшает здоровье на 35 за 60 сек.</Cell></Row>
+  <Row><Cell>ui_in_banePoison</Cell><Cell></Cell><Cell>Уменьшает здоровье на 35 за 60 сек.</Cell></Row>
+  <Row><Cell>buff_bane_poiton_2_desc</Cell><Cell></Cell><Cell>Уменьшает здоровье на 50 за 50 сек.</Cell></Row>
+  <Row><Cell>buff_bane_potion_2_desc</Cell><Cell></Cell><Cell>Уменьшает здоровье на 50 за 50 сек.</Cell></Row>
+  <Row><Cell>ui_in_banePoison_2</Cell><Cell></Cell><Cell>Уменьшает здоровье на 50 за 50 сек.</Cell></Row>
+  <Row><Cell>buff_bane_poiton_3_desc</Cell><Cell></Cell><Cell>Уменьшает здоровье на 65 за 40 сек.</Cell></Row>
+  <Row><Cell>buff_bane_potion_3_desc</Cell><Cell></Cell><Cell>Уменьшает здоровье на 65 за 40 сек.</Cell></Row>
+  <Row><Cell>ui_in_banePoison_3</Cell><Cell></Cell><Cell>Уменьшает здоровье на 65 за 40 сек.</Cell></Row>
+  <Row><Cell>buff_bane_poiton_4_desc</Cell><Cell></Cell><Cell>Уменьшает здоровье на 80 за 30 сек.</Cell></Row>
+  <Row><Cell>buff_bane_potion_4_desc</Cell><Cell></Cell><Cell>Уменьшает здоровье на 80 за 30 сек.</Cell></Row>
+  <Row><Cell>ui_in_banePoison_4</Cell><Cell></Cell><Cell>Уменьшает здоровье на 80 за 30 сек.</Cell></Row>
+  <Row><Cell>buff_perfume_shortStrong_desc</Cell><Cell></Cell><Cell>Повышает обаяние на 2 на 30 мин. В сочетании с другими духами снижает обаяние на 7.</Cell></Row>
+  <Row><Cell>ui_in_perfume_shortStrong</Cell><Cell></Cell><Cell>Повышает обаяние на 2 на 30 мин. В сочетании с другими духами снижает обаяние на 7.</Cell></Row>
+  <Row><Cell>buff_perfume_shortStrong_2_desc</Cell><Cell></Cell><Cell>Повышает обаяние на 3 на 35 мин. В сочетании с другими духами снижает обаяние на 7.</Cell></Row>
+  <Row><Cell>ui_in_perfume_shortStrong_medium</Cell><Cell></Cell><Cell>Повышает обаяние на 3 на 35 мин. В сочетании с другими духами снижает обаяние на 7.</Cell></Row>
+  <Row><Cell>buff_perfume_shortStrong_3_desc</Cell><Cell></Cell><Cell>Повышает обаяние на 4 на 40 мин. В сочетании с другими духами снижает обаяние на 7.</Cell></Row>
+  <Row><Cell>ui_in_perfume_shortStrong_high</Cell><Cell></Cell><Cell>Повышает обаяние на 4 на 40 мин. В сочетании с другими духами снижает обаяние на 7.</Cell></Row>
+  <Row><Cell>buff_perfume_shortStrong_4_desc</Cell><Cell></Cell><Cell>Повышает обаяние на 5 на 45 мин. В сочетании с другими духами снижает обаяние на 7.</Cell></Row>
+  <Row><Cell>ui_in_perfume_shortStrong_best</Cell><Cell></Cell><Cell>Повышает обаяние на 5 на 45 мин. В сочетании с другими духами снижает обаяние на 7.</Cell></Row>
+  <Row><Cell>buff_perfume_longWeak_desc</Cell><Cell></Cell><Cell>Повышает обаяние на 1 на 35 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_longWeak</Cell><Cell></Cell><Cell>Повышает обаяние на 1 на 35 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>buff_perfume_longWeak_2_desc</Cell><Cell></Cell><Cell>Повышает обаяние на 2 на 45 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_longWeak_medium</Cell><Cell></Cell><Cell>Повышает обаяние на 2 на 45 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>buff_perfume_longWeak_3_desc</Cell><Cell></Cell><Cell>Повышает обаяние на 3 на 50 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_longWeak_high</Cell><Cell></Cell><Cell>Повышает обаяние на 3 на 50 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>buff_perfume_longWeak_4_desc</Cell><Cell></Cell><Cell>Повышает обаяние на 4 на 60 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_longWeak_best</Cell><Cell></Cell><Cell>Повышает обаяние на 4 на 60 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>buff_morovyOblek_aetherOil_desc</Cell><Cell></Cell><Cell>Повышает живучесть на 1 и снижает обаяние на 3 на 30 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_morovyOblek_aetherOil</Cell><Cell></Cell><Cell>Повышает живучесть на 1 и снижает обаяние на 3 на 30 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>buff_morovyOblek_aetherOil_2_desc</Cell><Cell></Cell><Cell>Повышает живучесть на 2 и снижает обаяние на 2 на 45 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_morovyOblek_aetherOil_medium</Cell><Cell></Cell><Cell>Повышает живучесть на 2 и снижает обаяние на 2 на 45 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>buff_morovyOblek_aetherOil_3_desc</Cell><Cell></Cell><Cell>Повышает живучесть на 3 и снижает обаяние на 1 на 75 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_morovyOblek_aetherOil_high</Cell><Cell></Cell><Cell>Повышает живучесть на 3 и снижает обаяние на 1 на 75 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>buff_morovyOblek_aetherOil_4_desc</Cell><Cell></Cell><Cell>Повышает живучесть на 4 на 90 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_morovyOblek_aetherOil_best</Cell><Cell></Cell><Cell>Повышает живучесть на 4 на 90 мин. В сочетании с другими духами снижает обаяние на 5.</Cell></Row>
+  <Row><Cell>ui_in_potion_bard</Cell><Cell></Cell><Cell>На полдня повышает красноречие на 1 и увеличивает получаемый опыт на 3%.</Cell></Row>
+  <Row><Cell>ui_in_potion_bard_medium</Cell><Cell></Cell><Cell>На день повышает красноречие на 2 и увеличивает получаемый опыт на 6%. Повышает скорость чтения.</Cell></Row>
+  <Row><Cell>ui_in_potion_bard_high</Cell><Cell></Cell><Cell>На день повышает красноречие на 3 и увеличивает получаемый опыт на 9%. Повышает скорость чтения.</Cell></Row>
+  <Row><Cell>ui_in_potion_bard_best</Cell><Cell></Cell><Cell>На два дня повышает красноречие на 5 и увеличивает получаемый опыт на 15%. Повышает скорость чтения.</Cell></Row>
+  <Row><Cell>recipe_potion_aesop_usage</Cell><Cell></Cell><Cell>Повышает навыки верховой езды и обращения с собаками. Животные будут меньше тебя замечать.</Cell></Row>
+  <Row><Cell>recipe_potion_bane_usage</Cell><Cell></Cell><Cell>Постепенно уменьшает здоровье. Высшее качество увеличивает урон и скорость действия.</Cell></Row>
+  <Row><Cell>recipe_potion_bard_usage</Cell><Cell></Cell><Cell>Повышает красноречие и количество получаемого опыта. Более качественное снадобье также повышает скорость чтения.</Cell></Row>
+  <Row><Cell>recipe_potion_nighthawk_usage</Cell><Cell></Cell><Cell>Помогает лучше видеть в темноте. Более качественное снадобье также повышает скорость передвижения и замедляет расход энергии.</Cell></Row>
+  <Row><Cell>recipe_potion_hair_o_dog_usage</Cell><Cell></Cell><Cell>Уменьшает опьянение. Более качественное снадобье снимает похмелье, а высшее качество временно подавляет последствия пьянства.</Cell></Row>
+  <Row><Cell>kcr_defeat_wakeup</Cell><Cell></Cell><Cell>Ты пережил бой. Прошло несколько часов. Проверь свои вещи.</Cell></Row>
+  <Row><Cell>well_rested_desc</Cell><Cell></Cell><Cell>После полноценного сна в хорошей кровати выносливость восстанавливается на 10% быстрее в течение 24 часов.</Cell></Row>
+  <Row><Cell>kcr_mentorship_name</Cell><Cell></Cell><Cell>Наставничество</Cell></Row>
+  <Row><Cell>kcr_mentorship_desc</Cell><Cell></Cell><Cell>В течение 24 часов ты получаешь на 5% больше опыта в навыках, которым обучает твой наставник.</Cell></Row>
+  <Row><Cell>ui_kcr_mentorship</Cell><Cell></Cell><Cell>Попросить совета (+5% опыта в изучаемых навыках на 24 часа)</Cell></Row>
+  <Row><Cell>ui_kcr_force_open</Cell><Cell></Cell><Cell>Взломать силой</Cell></Row>
+  <Row><Cell>kcr_force_open_strength_10</Cell><Cell></Cell><Cell>Требуется сила 10.</Cell></Row>
+  <Row><Cell>kcr_force_open_strength_15</Cell><Cell></Cell><Cell>Требуется сила 15.</Cell></Row>
+  <Row><Cell>kcr_force_open_strength_22</Cell><Cell></Cell><Cell>Требуется сила 22.</Cell></Row>
+  <Row><Cell>kcr_force_open_stamina</Cell><Cell></Cell><Cell>Недостаточно выносливости.</Cell></Row>
+  <Row><Cell>kcr_force_open_success</Cell><Cell></Cell><Cell>Ты взломал замок.</Cell></Row>
+  <Row><Cell>kcr_force_open_failure</Cell><Cell></Cell><Cell>Замок не поддался.</Cell></Row>
+</Table>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kcd_mod>
+  <info>
+    <name>KingdomComeRefined</name>
+    <modid>kingdomcomerefined</modid>
+    <description>A Normal-mode rebalance for combat, progression, trade and perks.</description>
+    <author>KingdomComeRefined</author>
+    <version>1.0.0</version>
+    <modifies_level>false</modifies_level>
+  </info>
+  <supports>
+    <kcd_version>1.5.6</kcd_version>
+  </supports>
+</kcd_mod>

@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Table>
+  <Row><Cell>perk_the_hammer_and_the_anvil_desc</Cell><Cell></Cell><Cell>Every time you fully charge your attack with a heavy melee weapon, the attack will be 7.5% stronger.</Cell></Row>
+  <Row><Cell>perk_heartseeker_ii_desc</Cell><Cell></Cell><Cell>If you hit your target in the chest, your shot will deal a total of 25% more damage. Shots to the heart from behind will also trigger this effect.</Cell></Row>
+  <Row><Cell>perk_creative_soul_desc</Cell><Cell></Cell><Cell>Your Energy will slowly replenish while doing Alchemy, Sharpening, Blacksmithing or playing Dice. While brewing potions, your Nourishment will not decrease.</Cell></Row>
+  <Row><Cell>perk_enthusiast_desc</Cell><Cell></Cell><Cell>While brewing potions, your Nourishment will not decrease.</Cell></Row>
+  <Row><Cell>perk_vanguard_desc</Cell><Cell></Cell><Cell>Shield blocks cost you 20% less stamina.</Cell></Row>
+  <Row><Cell>perk_plizivej_prizrak_desc</Cell><Cell></Cell><Cell>When sneaking, your movement will be 10% faster.</Cell></Row>
+  <Row><Cell>perk_plizivej_prizrak_ii_desc</Cell><Cell></Cell><Cell>When sneaking, your movement will be 20% faster.</Cell></Row>
+  <Row><Cell>perk_runaway_boy_desc</Cell><Cell></Cell><Cell>You'll be 15% faster when sprinting.</Cell></Row>
+  <Row><Cell>perk_battle_cry_desc</Cell><Cell></Cell><Cell>If you use a Battle cry during combat, you deal 5% more damage. The effect lasts for 20 seconds.</Cell></Row>
+  <Row><Cell>perk_battle_cry_ii_desc</Cell><Cell></Cell><Cell>If you use a Battle cry during combat, you deal 10% more damage in total. The effect lasts for 20 seconds.</Cell></Row>
+  <Row><Cell>perk_razor_sharp_desc</Cell><Cell></Cell><Cell>If you sharpen a weapon on the grindstone to a condition of 98% or higher, the weapon gains a bonus effect that increases its slashing damage by 5%. This effect will remain active as long as the weapon’s condition stays above 75%.</Cell></Row>
+  <Row><Cell>perk_sevenleague_desc</Cell><Cell></Cell><Cell>While wearing boots you repaired yourself, sprinting costs 10% less Stamina.</Cell></Row>
+  <Row><Cell>perk_sevenleague_ii_desc</Cell><Cell></Cell><Cell>While wearing boots you repaired yourself, sprinting costs 20% less Stamina.</Cell></Row>
+  <Row><Cell>perk_opilecke_stesti_desc</Cell><Cell></Cell><Cell>When you're in the positive phase of drunkenness, you get a bonus of up to +3 to Thievery.</Cell></Row>
+  <Row><Cell>perk_heavy_duty_desc</Cell><Cell></Cell><Cell>When you're in the positive phase of drunkenness, you gradually gain up to a +3 bonus on your Craftsmanship skill.</Cell></Row>
+  <Row><Cell>perk_pub_brawler_desc</Cell><Cell></Cell><Cell>When you're in the positive phase of drunkenness, you'll get a bonus of up to +3 to your Unarmed combat skill.</Cell></Row>
+  <Row><Cell>perk_defender_desc</Cell><Cell></Cell><Cell>In combat, Mutt will be tougher and will take 25% less damage from enemies.</Cell></Row>
+  <Row><Cell>perk_ghillie_suit_desc</Cell><Cell></Cell><Cell>While in the forest, your scent will be halved, your stamina will recover 5% faster, your Strength, Vitality and Agility will be increased by 1 and your Stealth skill will be increased by 2.</Cell></Row>
+  <Row><Cell>perk_ghillie_suit_ii_desc</Cell><Cell></Cell><Cell>You can move through the forest as if you were a forest spirit yourself. Your Stamina will regenerate 10% faster, your Strength and Agility will count as 2 higher, and your Stealth skill will count as 3 higher. The rest of the effects remain the same.</Cell></Row>
+  <Row><Cell>perk_train_hard_fight_easy_desc</Cell><Cell></Cell><Cell>Melee weapons require 1 less Strength.</Cell></Row>
+  <Row><Cell>perk_train_hard_fight_easy_ii_desc</Cell><Cell></Cell><Cell>All weapons require 2 less Strength.</Cell></Row>
+  <Row><Cell>perk_deft_hands_desc</Cell><Cell></Cell><Cell>Melee weapons require 1 less Agility.</Cell></Row>
+  <Row><Cell>perk_deft_hands_ii_desc</Cell><Cell></Cell><Cell>All weapons require 2 less Agility.</Cell></Row>
+  <Row><Cell>perk_memorable_desc</Cell><Cell></Cell><Cell>You gain 10% more reputation. Changes in your reputation, good or bad, spread 20% less widely across the land and among different groups of people.</Cell></Row>
+  <Row><Cell>perk_charlatan_desc</Cell><Cell></Cell><Cell>You can sell the potions you brew for 10% more.</Cell></Row>
+  <Row><Cell>perk_balanced_diet_desc</Cell><Cell></Cell><Cell>If you don't overeat, get drunk or starve for 24 consecutive in-game hours, your stamina will recover 10% faster and you will gain 10% more experience in the Vitality stat. If you overeat, get drunk or starve, you will lose the perk effect and will need to reactivate it.</Cell></Row>
+  <Row><Cell>buff_balanced_diet_desc</Cell><Cell></Cell><Cell>You managed to avoid starvation, overeating and getting drunk for 24 in-game hours. Thanks to maintaining this lifestyle, you gain 10% more XP on Vitality and your Stamina recovers 10% faster.</Cell></Row>
+  <Row><Cell>perk_hranicarsky_beh_desc</Cell><Cell></Cell><Cell>After 6 seconds of fast sprinting, you will briefly get a big bonus on stamina recovery. When you slow down afterwards, you'll quickly regain your strength and can start running again.</Cell></Row>
+  <Row><Cell>perk_kaminka_desc</Cell><Cell></Cell><Cell>When sleeping in the wilderness, your dog keeps you warm. If Mutt is nearby and obedient, you recover Energy 20% faster.</Cell></Row>
+  <Row><Cell>perk_sedlar_desc</Cell><Cell></Cell><Cell>Repairs with a Cobbler's kit will be 20% more efficient. Additionally, your horse can carry 20% more.</Cell></Row>
+  <Row><Cell>perk_cmuchal_desc</Cell><Cell></Cell><Cell>Mutt can sniff out enemies and other potential trouble at a much greater distance. This makes it easier to spot and avoid an ambush or other events during fast travel. When travelling with you outside combat, he may give a quiet bark to warn you of nearby threats.</Cell></Row>
+  <Row><Cell>perk_contemplative_desc</Cell><Cell></Cell><Cell>As long as you remain still, your Energy will decrease 50% slower and your Nourishment 25% slower.</Cell></Row>
+  <Row><Cell>perk_revenant_desc</Cell><Cell></Cell><Cell>Your health will gradually regenerate up to 35 health points. This effect does not apply if you are in combat or bleeding.</Cell></Row>
+  <Row><Cell>perk_revenant_ii_desc</Cell><Cell></Cell><Cell>Your health will slowly recover up to 60 health points continuously. The effect does not apply if you are in combat or bleeding.</Cell></Row>
+  <Row><Cell>perk_enhancing_mixture_desc</Cell><Cell></Cell><Cell>When you're drunk, using any potion will heal you in addition to its own effect. The healing effect will be stronger the drunker you are (in the positive phase of drunkenness), but will never exceed 10 Health.</Cell></Row>
+  <Row><Cell>perk_arm_of_beowulf_desc</Cell><Cell></Cell><Cell>You can use a longsword together with a shield or a torch. While its superior range can prove useful, your attacks with such a weapon will be 30% slower and will cost you 20% more stamina. You will be able to perform shortsword combos, but not longsword combos.</Cell></Row>
+  <Row><Cell>buff_one_hand_longsword_desc</Cell><Cell></Cell><Cell>Using a longsword with just one hand is difficult even for a strongman like yourself. Attacks are therefore 30% slower and will cost you 20% more Stamina.</Cell></Row>
+  <Row><Cell>buff_bard_potion_desc</Cell><Cell></Cell><Cell>Increases Speech by 1 and increases the amount of experience gained by 3%.</Cell></Row>
+  <Row><Cell>buff_bard_potion_2_desc</Cell><Cell></Cell><Cell>Increases Speech by 2, increases reading speed and increases the amount of experience gained by 6%.</Cell></Row>
+  <Row><Cell>buff_bard_potion_3_desc</Cell><Cell></Cell><Cell>Increases Speech by 3, increases reading speed and increases the amount of experience gained by 9%.</Cell></Row>
+  <Row><Cell>buff_bard_potion_4_desc</Cell><Cell></Cell><Cell>Increases Speech by 5, increases reading speed and increases the amount of experience gained by 15%.</Cell></Row>
+  <Row><Cell>perk_flower_power_desc</Cell><Cell></Cell><Cell>If you have more than 30 fresh or dried herbs (not spoiled) in your inventory, you will gain 10% more Speech experience.</Cell></Row>
+  <Row><Cell>buff_flower_power_desc</Cell><Cell></Cell><Cell>You're carrying many herbs which produce a surprisingly pleasant scent. You gain 10% more Speech experience.</Cell></Row>
+  <Row><Cell>perk_they_will_never_know_desc</Cell><Cell></Cell><Cell>Hitting a target unaware of you will deal 33% more damage.</Cell></Row>
+  <Row><Cell>perk_trustworthypartner_desc</Cell><Cell></Cell><Cell>You're much less likely to be caught selling stolen goods.</Cell></Row>
+  <Row><Cell>perk_cistota_pul_zdravi_desc</Cell><Cell></Cell><Cell>If you go to bed clean, you'll heal 25% faster while you sleep.</Cell></Row>
+  <Row><Cell>perk_eagle_eye_desc</Cell><Cell></Cell><Cell>When aiming with a bow or crossbow, time slows to half speed. The effect lasts for 3 seconds or until you fire.</Cell></Row>
+  <Row><Cell>perk_one_shot_at_glory_desc</Cell><Cell></Cell><Cell>If you kill an enemy with a ranged weapon, your next shot within 16 seconds will deal 30% more damage.</Cell></Row>
+  <Row><Cell>buff_one_shot_at_glory_desc</Cell><Cell></Cell><Cell>You took out the enemy with a shot. Your next shot within 16 seconds deals 30% more damage.</Cell></Row>
+  <Row><Cell>perk_discoverer_desc</Cell><Cell></Cell><Cell>When you discover a new point of interest, you gain 10% more experience for 24 in-game hours. Further discoveries while the effect is active do not renew it.</Cell></Row>
+  <Row><Cell>kcr_exploration_desc</Cell><Cell></Cell><Cell>You gain 10% more experience for 24 in-game hours after discovering a new point of interest.</Cell></Row>
+  <Row><Cell>buff_artemisia_desc</Cell><Cell></Cell><Cell>Increases Strength by 3. Lasts 1 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_artemisia</Cell><Cell></Cell><Cell>Increases Strength by 3. Lasts 1 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_artemisia_2_desc</Cell><Cell></Cell><Cell>Increases Strength by 3. Attacks and defence cost 10% less Stamina. Lasts 90 sec.</Cell></Row>
+  <Row><Cell>ui_in_potion_artemisia_medium</Cell><Cell></Cell><Cell>Increases Strength by 3. Attacks and defence cost 10% less Stamina. Lasts 90 sec. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_artemisia_3_desc</Cell><Cell></Cell><Cell>Increases Strength by 3. Attacks and defence cost 15% less Stamina. Lasts 2 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_artemisia_high</Cell><Cell></Cell><Cell>Increases Strength by 3. Attacks and defence cost 15% less Stamina. Lasts 2 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_artemisia_4_desc</Cell><Cell></Cell><Cell>Increases Strength by 3. Attacks and defence cost 25% less Stamina. Lasts 3 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_artemisia_best</Cell><Cell></Cell><Cell>Increases Strength by 3. Attacks and defence cost 25% less Stamina. Lasts 3 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_bowmans_brew_desc</Cell><Cell></Cell><Cell>Increases Marksmanship by 3. Lasts 2 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_bowmanBrew</Cell><Cell></Cell><Cell>Increases Marksmanship by 3. Lasts 2 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_bowmans_brew_2_desc</Cell><Cell></Cell><Cell>Increases Marksmanship by 3. Stamina drains 10% slower while aiming. Lasts 3 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_bowmanBrew_medium</Cell><Cell></Cell><Cell>Increases Marksmanship by 3. Stamina drains 10% slower while aiming. Lasts 3 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_bowmans_brew_3_desc</Cell><Cell></Cell><Cell>Increases Marksmanship by 3. Stamina drains 20% slower while aiming. Lasts 4 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_bowmanBrew_high</Cell><Cell></Cell><Cell>Increases Marksmanship by 3. Stamina drains 20% slower while aiming. Lasts 4 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_bowmans_brew_4_desc</Cell><Cell></Cell><Cell>Increases Marksmanship by 3. Stamina drains 30% slower while aiming. Lasts 5 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_bowmanBrew_best</Cell><Cell></Cell><Cell>Increases Marksmanship by 3. Stamina drains 30% slower while aiming. Lasts 5 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_embrocation_potion_desc</Cell><Cell></Cell><Cell>Increases Agility by 3. Lasts 90 sec.</Cell></Row>
+  <Row><Cell>ui_in_potion_embrocation</Cell><Cell></Cell><Cell>Increases Agility by 3. Lasts 90 sec. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_embrocation_potion_2_desc</Cell><Cell></Cell><Cell>Increases Agility by 3. Sprinting costs 10% less Stamina. Lasts 2 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_embrocation_medium</Cell><Cell></Cell><Cell>Increases Agility by 3. Sprinting costs 10% less Stamina. Lasts 2 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_embrocation_potion_3_desc</Cell><Cell></Cell><Cell>Increases Agility by 3. Sprinting costs 15% less Stamina. Lasts 150 sec.</Cell></Row>
+  <Row><Cell>ui_in_potion_embrocation_high</Cell><Cell></Cell><Cell>Increases Agility by 3. Sprinting costs 15% less Stamina. Lasts 150 sec. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_embrocation_potion_4_desc</Cell><Cell></Cell><Cell>Increases Agility by 3. Sprinting costs 25% less Stamina. Lasts 3 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_embrocation_best</Cell><Cell></Cell><Cell>Increases Agility by 3. Sprinting costs 25% less Stamina. Lasts 3 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_stamina_potion_desc</Cell><Cell></Cell><Cell>Increases maximum Stamina by 10%. Lasts 1 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_stamina</Cell><Cell></Cell><Cell>Increases maximum Stamina by 10%. Lasts 1 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_stamina_potion_2_desc</Cell><Cell></Cell><Cell>Increases maximum Stamina by 15%. Lasts 90 sec.</Cell></Row>
+  <Row><Cell>ui_in_potion_stamina_medium</Cell><Cell></Cell><Cell>Increases maximum Stamina by 15%. Lasts 90 sec. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_stamina_potion_3_desc</Cell><Cell></Cell><Cell>Increases maximum Stamina by 20%. Stamina recovers 10% faster. Lasts 2 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_stamina_high</Cell><Cell></Cell><Cell>Increases maximum Stamina by 20%. Stamina recovers 10% faster. Lasts 2 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_stamina_potion_4_desc</Cell><Cell></Cell><Cell>Increases maximum Stamina by 30%. Stamina recovers 15% faster. Lasts 3 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_stamina_best</Cell><Cell></Cell><Cell>Increases maximum Stamina by 30%. Stamina recovers 15% faster. Lasts 3 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_vitality_potion_desc</Cell><Cell></Cell><Cell>You lose 10% less Health and Stamina from hits. Reduces fall damage by 5%. Lasts 1 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_aquaVitalis</Cell><Cell></Cell><Cell>You lose 10% less Health and Stamina from hits. Reduces fall damage by 5%. Lasts 1 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_vitality_potion_2_desc</Cell><Cell></Cell><Cell>You lose 15% less Health and Stamina from hits. Reduces fall damage by 10%. Slows bleeding. Lasts 90 sec.</Cell></Row>
+  <Row><Cell>ui_in_potion_aquaVitalis_medium</Cell><Cell></Cell><Cell>You lose 15% less Health and Stamina from hits. Reduces fall damage by 10%. Slows bleeding. Lasts 90 sec. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_vitality_potion_3_desc</Cell><Cell></Cell><Cell>You lose 20% less Health and Stamina from hits. Reduces fall damage by 15%. Slows bleeding. Lasts 2 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_aquaVitalis_high</Cell><Cell></Cell><Cell>You lose 20% less Health and Stamina from hits. Reduces fall damage by 15%. Slows bleeding. Lasts 2 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_vitality_potion_4_desc</Cell><Cell></Cell><Cell>You lose 30% less Health and Stamina from hits. Reduces fall damage by 20%. Slows bleeding. Lasts 3 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_aquaVitalis_best</Cell><Cell></Cell><Cell>You lose 30% less Health and Stamina from hits. Reduces fall damage by 20%. Slows bleeding. Lasts 3 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_painkiller_desc</Cell><Cell></Cell><Cell>Suppresses the effects of injury and reduces the loss of maximum Stamina from low Health by 15%. Lasts 1 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_painkiller</Cell><Cell></Cell><Cell>Suppresses the effects of injury and reduces the loss of maximum Stamina from low Health by 15%. Lasts 1 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_painkiller_2_desc</Cell><Cell></Cell><Cell>Suppresses the effects of injury and reduces the loss of maximum Stamina from low Health by 25%. Lasts 90 sec.</Cell></Row>
+  <Row><Cell>ui_in_potion_painkiller_2</Cell><Cell></Cell><Cell>Suppresses the effects of injury and reduces the loss of maximum Stamina from low Health by 25%. Lasts 90 sec. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_painkiller_3_desc</Cell><Cell></Cell><Cell>Suppresses the effects of injury and reduces the loss of maximum Stamina from low Health by 35%. Lasts 2 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_painkiller_3</Cell><Cell></Cell><Cell>Suppresses the effects of injury and reduces the loss of maximum Stamina from low Health by 35%. Lasts 2 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_painkiller_4_desc</Cell><Cell></Cell><Cell>Suppresses the effects of injury and reduces the loss of maximum Stamina from low Health by 50%. Lasts 3 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_painkiller_4</Cell><Cell></Cell><Cell>Suppresses the effects of injury and reduces the loss of maximum Stamina from low Health by 50%. Lasts 3 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_padfoot_potion_desc</Cell><Cell></Cell><Cell>Increases Craftsmanship and Thievery by 1. Lasts 30 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_padfoot</Cell><Cell></Cell><Cell>Increases Craftsmanship and Thievery by 1. Lasts 30 min.</Cell></Row>
+  <Row><Cell>buff_padfoot_potion_2_desc</Cell><Cell></Cell><Cell>Increases Craftsmanship and Thievery by 2. Lasts 40 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_padfoot_2</Cell><Cell></Cell><Cell>Increases Craftsmanship and Thievery by 2. Lasts 40 min.</Cell></Row>
+  <Row><Cell>buff_padfoot_potion_3_desc</Cell><Cell></Cell><Cell>Increases Craftsmanship and Thievery by 3. Lasts 50 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_padfoot_3</Cell><Cell></Cell><Cell>Increases Craftsmanship and Thievery by 3. Lasts 50 min.</Cell></Row>
+  <Row><Cell>buff_padfoot_potion_4_desc</Cell><Cell></Cell><Cell>Increases Craftsmanship and Thievery by 5. Lasts 60 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_padfoot_4</Cell><Cell></Cell><Cell>Increases Craftsmanship and Thievery by 5. Lasts 60 min.</Cell></Row>
+  <Row><Cell>buff_horseman_potion_desc</Cell><Cell></Cell><Cell>Increases Horsemanship and Houndmaster by 1. Animals are less likely to notice you. Lasts 30 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_aesop</Cell><Cell></Cell><Cell>Increases Horsemanship and Houndmaster by 1. Animals are less likely to notice you. Lasts 30 min.</Cell></Row>
+  <Row><Cell>buff_horseman_potion_2_desc</Cell><Cell></Cell><Cell>Increases Horsemanship and Houndmaster by 2. Animals are less likely to notice you. Lasts 45 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_aesop_medium</Cell><Cell></Cell><Cell>Increases Horsemanship and Houndmaster by 2. Animals are less likely to notice you. Lasts 45 min.</Cell></Row>
+  <Row><Cell>buff_horseman_potion_3_desc</Cell><Cell></Cell><Cell>Increases Horsemanship and Houndmaster by 3. Animals are less likely to notice you. Lasts 50 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_aesop_high</Cell><Cell></Cell><Cell>Increases Horsemanship and Houndmaster by 3. Animals are less likely to notice you. Lasts 50 min.</Cell></Row>
+  <Row><Cell>buff_horseman_potion_4_desc</Cell><Cell></Cell><Cell>Increases Horsemanship and Houndmaster by 5. Animals are less likely to notice you. Lasts 60 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_aesop_best</Cell><Cell></Cell><Cell>Increases Horsemanship and Houndmaster by 5. Animals are less likely to notice you. Lasts 60 min.</Cell></Row>
+  <Row><Cell>potion_antiInflammatoryPotion_desc</Cell><Cell></Cell><Cell>Raises Agility and Strength by 1. Lasts 30 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiIflammatoryPotion</Cell><Cell></Cell><Cell>Raises Agility and Strength by 1. Lasts 30 min.</Cell></Row>
+  <Row><Cell>potion_antiInflammatoryPotion_2_desc</Cell><Cell></Cell><Cell>Raises Agility and Strength by 2. Lasts 40 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiIflammatoryPotion_medium</Cell><Cell></Cell><Cell>Raises Agility and Strength by 2. Lasts 40 min.</Cell></Row>
+  <Row><Cell>potion_antiInflammatoryPotion_3_desc</Cell><Cell></Cell><Cell>Raises Agility and Strength by 2. You gain 5% more experience in both attributes. Lasts 50 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiIflammatoryPotion_high</Cell><Cell></Cell><Cell>Raises Agility and Strength by 2. You gain 5% more experience in both attributes. Lasts 50 min.</Cell></Row>
+  <Row><Cell>potion_antiInflammatoryPotion_4_desc</Cell><Cell></Cell><Cell>Raises Agility and Strength by 3. You gain 15% more experience in both attributes. Lasts 60 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiIflammatoryPotion_best</Cell><Cell></Cell><Cell>Raises Agility and Strength by 3. You gain 15% more experience in both attributes. Lasts 60 min.</Cell></Row>
+  <Row><Cell>buff_potion_maliruvLek_potion_desc</Cell><Cell></Cell><Cell>Quiets the frightening thoughts and menacing voices. Gradually heals 50 Health over 3 minutes. Raises Vitality by 3.</Cell></Row>
+  <Row><Cell>ui_in_maliruvLek_potion</Cell><Cell></Cell><Cell>Quiets the frightening thoughts and menacing voices. Gradually heals 50 Health over 3 minutes. Raises Vitality by 3. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_potion_maliruvLek_potion_2_desc</Cell><Cell></Cell><Cell>Quiets the frightening thoughts and menacing voices. Gradually heals 50 Health over 3 minutes. Raises Vitality by 3.</Cell></Row>
+  <Row><Cell>ui_in_maliruvLek_potion_medium</Cell><Cell></Cell><Cell>Quiets the frightening thoughts and menacing voices. Gradually heals 50 Health over 3 minutes. Raises Vitality by 3. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_potion_maliruvLek_potion_3_desc</Cell><Cell></Cell><Cell>Quiets the frightening thoughts and menacing voices. Gradually heals 75 Health over 3 minutes. Raises Vitality by 3.</Cell></Row>
+  <Row><Cell>ui_in_maliruvLek_potion_high</Cell><Cell></Cell><Cell>Quiets the frightening thoughts and menacing voices. Gradually heals 75 Health over 3 minutes. Raises Vitality by 3. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_potion_maliruvLek_potion_4_desc</Cell><Cell></Cell><Cell>Quiets the frightening thoughts and menacing voices. Gradually heals 75 Health over 3 minutes. Raises Vitality by 3. Unblocked hits deplete 10% less Stamina.</Cell></Row>
+  <Row><Cell>ui_in_maliruvLek_potion_best</Cell><Cell></Cell><Cell>Quiets the frightening thoughts and menacing voices. Gradually heals 75 Health over 3 minutes. Raises Vitality by 3. Unblocked hits deplete 10% less Stamina. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_potion_antiPlaguePotion_desc</Cell><Cell></Cell><Cell>Raises Vitality by 3, and healing potions heal you 10% faster. Lasts 1 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiPlaguePotion</Cell><Cell></Cell><Cell>Raises Vitality by 3, and healing potions heal you 10% faster. Lasts 1 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_potion_antiPlaguePotion_2_desc</Cell><Cell></Cell><Cell>Raises Vitality by 3, and healing potions heal you 20% faster. Lasts 90 sec.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiPlaguePotion_medium</Cell><Cell></Cell><Cell>Raises Vitality by 3, and healing potions heal you 20% faster. Lasts 90 sec. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_potion_antiPlaguePotion_3_desc</Cell><Cell></Cell><Cell>Raises Vitality by 3, and healing potions heal you 30% faster. You gain 8% more Vitality experience. Lasts 2 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiPlaguePotion_high</Cell><Cell></Cell><Cell>Raises Vitality by 3, and healing potions heal you 30% faster. You gain 8% more Vitality experience. Lasts 2 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>buff_potion_antiPlaguePotion_4_desc</Cell><Cell></Cell><Cell>Raises Vitality by 3, and healing potions heal you 40% faster. You gain 15% more Vitality experience. Lasts 3 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_antiPlaguePotion_best</Cell><Cell></Cell><Cell>Raises Vitality by 3, and healing potions heal you 40% faster. You gain 15% more Vitality experience. Lasts 3 min. Contains alcohol.</Cell></Row>
+  <Row><Cell>ui_in_potion_insomnia</Cell><Cell></Cell><Cell>Energy decreases 3% slower. Lasts 30 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_insomnia_medium</Cell><Cell></Cell><Cell>Energy decreases 4% slower. Lasts 45 min.</Cell></Row>
+  <Row><Cell>buff_insomia_potion_3_desc</Cell><Cell></Cell><Cell>Energy decreases 5% slower. Lasts 60 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_insomnia_high</Cell><Cell></Cell><Cell>Energy decreases 5% slower. Lasts 60 min.</Cell></Row>
+  <Row><Cell>buff_insomia_potion_4_desc</Cell><Cell></Cell><Cell>Energy decreases 10% slower. Lasts 90 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_insomnia_best</Cell><Cell></Cell><Cell>Energy decreases 10% slower. Lasts 90 min.</Cell></Row>
+  <Row><Cell>recipe_potion_energy_usage</Cell><Cell></Cell><Cell>Slows tiring. Better quality increases the effect.</Cell></Row>
+  <Row><Cell>ui_in_recipe_energyPotion</Cell><Cell></Cell><Cell>Slows down fatigue. Better quality increases the effect.</Cell></Row>
+  <Row><Cell>buff_savegame_2_desc</Cell><Cell></Cell><Cell>Restores 10 Health points.</Cell></Row>
+  <Row><Cell>buff_savegame_3_desc</Cell><Cell></Cell><Cell>Restores 20 Health points.</Cell></Row>
+  <Row><Cell>buff_savegame_4_desc</Cell><Cell></Cell><Cell>Restores 30 Health points.</Cell></Row>
+  <Row><Cell>ui_in_potion_saviourSchnapps</Cell><Cell></Cell><Cell>Saves the game and causes strong intoxication.</Cell></Row>
+  <Row><Cell>ui_in_potion_saviourSchnapps_2</Cell><Cell></Cell><Cell>Saves the game, heals 10 Health points and causes intoxication.</Cell></Row>
+  <Row><Cell>ui_in_potion_saviourSchnapps_3</Cell><Cell></Cell><Cell>Saves the game, heals 20 Health points and causes mild intoxication.</Cell></Row>
+  <Row><Cell>ui_in_potion_saviourSchnapps_4</Cell><Cell></Cell><Cell>Saves the game, heals 30 Health points and causes slight intoxication.</Cell></Row>
+  <Row><Cell>recipe_potion_saviourSchnapps_usage</Cell><Cell></Cell><Cell>Saves the game. Better quality restores more Health and causes less intoxication.</Cell></Row>
+  <Row><Cell>ui_in_recipe_savePotion</Cell><Cell></Cell><Cell>Saves your game. Better quality restores more Health and causes less intoxication.</Cell></Row>
+  <Row><Cell>buff_nighthawk_potion_desc</Cell><Cell></Cell><Cell>You can see better in the dark. Vision increases by 5%. Lasts 20 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_nighthawk</Cell><Cell></Cell><Cell>You can see better in the dark. Vision increases by 5%. Lasts 20 min.</Cell></Row>
+  <Row><Cell>buff_nighthawk_potion_2_desc</Cell><Cell></Cell><Cell>You can see better in the dark. Vision increases by 10%. Energy decreases 5% slower. Movement speed increases by 2%. Lasts 20 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_nighthawk_2</Cell><Cell></Cell><Cell>You can see better in the dark. Vision increases by 10%. Energy decreases 5% slower. Movement speed increases by 2%. Lasts 20 min.</Cell></Row>
+  <Row><Cell>buff_nighthawk_potion_3_desc</Cell><Cell></Cell><Cell>You can see better in the dark. Vision increases by 15%. Energy decreases 8% slower. Movement speed increases by 3%. Lasts 20 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_nighthawk_3</Cell><Cell></Cell><Cell>You can see better in the dark. Vision increases by 15%. Energy decreases 8% slower. Movement speed increases by 3%. Lasts 20 min.</Cell></Row>
+  <Row><Cell>buff_nighthawk_potion_4_desc</Cell><Cell></Cell><Cell>You can see better in the dark. Vision increases by 20%. Energy decreases 10% slower. Movement speed increases by 5%. Lasts 20 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_nighthawk_4</Cell><Cell></Cell><Cell>You can see better in the dark. Vision increases by 20%. Energy decreases 10% slower. Movement speed increases by 5%. Lasts 20 min.</Cell></Row>
+  <Row><Cell>buff_chamomile_decoction_desc</Cell><Cell></Cell><Cell>Sleeping heals you 5% faster. Lasts 48 min.</Cell></Row>
+  <Row><Cell>ui_in_chamomile_decoction</Cell><Cell></Cell><Cell>Sleeping heals you 5% faster. Lasts 48 min.</Cell></Row>
+  <Row><Cell>buff_chamomile_decoction_2_desc</Cell><Cell></Cell><Cell>Sleeping heals you 10% faster. Lasts 60 min.</Cell></Row>
+  <Row><Cell>ui_in_chamomile_decoction_medium</Cell><Cell></Cell><Cell>Sleeping heals you 10% faster. Lasts 60 min.</Cell></Row>
+  <Row><Cell>buff_chamomile_decoction_3_desc</Cell><Cell></Cell><Cell>Sleeping heals you 15% faster. You recover Energy 10% faster while sleeping. Lasts 75 min.</Cell></Row>
+  <Row><Cell>ui_in_chamomile_decoction_high</Cell><Cell></Cell><Cell>Sleeping heals you 15% faster. You recover Energy 10% faster while sleeping. Lasts 75 min.</Cell></Row>
+  <Row><Cell>buff_chamomile_decoction_4_desc</Cell><Cell></Cell><Cell>Sleeping heals you 20% faster. You recover Energy 15% faster while sleeping. Lasts 90 min.</Cell></Row>
+  <Row><Cell>ui_in_chamomile_decoction_best</Cell><Cell></Cell><Cell>Sleeping heals you 20% faster. You recover Energy 15% faster while sleeping. Lasts 90 min.</Cell></Row>
+  <Row><Cell>buff_antidote_desc</Cell><Cell></Cell><Cell>Decreases Nourishment by 10 and cures food poisoning.</Cell></Row>
+  <Row><Cell>ui_in_potion_antidote</Cell><Cell></Cell><Cell>Decreases Nourishment by 10 and cures food poisoning.</Cell></Row>
+  <Row><Cell>buff_antidote_2_desc</Cell><Cell></Cell><Cell>Decreases Nourishment by 15 and cures food poisoning. Increases Vitality by 1. Lasts 30 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_antidote_medium</Cell><Cell></Cell><Cell>Decreases Nourishment by 15 and cures food poisoning. Increases Vitality by 1. Lasts 30 min.</Cell></Row>
+  <Row><Cell>buff_antidote_3_desc</Cell><Cell></Cell><Cell>Decreases Nourishment by 20 and cures all poisoning. Increases Vitality by 2. Lasts 45 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_antidote_high</Cell><Cell></Cell><Cell>Decreases Nourishment by 20 and cures all poisoning. Increases Vitality by 2. Lasts 45 min.</Cell></Row>
+  <Row><Cell>buff_antidote_4_desc</Cell><Cell></Cell><Cell>Decreases Nourishment by 25 and cures all poisoning. Increases Vitality by 3. Lasts 60 min.</Cell></Row>
+  <Row><Cell>ui_in_potion_antidote_best</Cell><Cell></Cell><Cell>Decreases Nourishment by 25 and cures all poisoning. Increases Vitality by 3. Lasts 60 min.</Cell></Row>
+  <Row><Cell>buff_hair_o_dog_potion_desc</Cell><Cell></Cell><Cell>Reduces drunkenness.</Cell></Row>
+  <Row><Cell>ui_in_potion_hair_o_dog</Cell><Cell></Cell><Cell>Reduces drunkenness.</Cell></Row>
+  <Row><Cell>buff_hair_o_dog_potion_2_desc</Cell><Cell></Cell><Cell>Reduces drunkenness. Removes hangover.</Cell></Row>
+  <Row><Cell>ui_in_potion_hair_o_dog_medium</Cell><Cell></Cell><Cell>Reduces drunkenness. Removes hangover.</Cell></Row>
+  <Row><Cell>buff_hair_o_dog_potion_3_desc</Cell><Cell></Cell><Cell>Reduces drunkenness. Removes hangover.</Cell></Row>
+  <Row><Cell>ui_in_potion_hair_o_dog_high</Cell><Cell></Cell><Cell>Reduces drunkenness. Removes hangover.</Cell></Row>
+  <Row><Cell>buff_hair_o_dog_potion_4_desc</Cell><Cell></Cell><Cell>Reduces drunkenness. Removes hangover. Suppresses the effects of alcoholism for 30 minutes.</Cell></Row>
+  <Row><Cell>ui_in_potion_hair_o_dog_best</Cell><Cell></Cell><Cell>Reduces drunkenness. Removes hangover. Suppresses the effects of alcoholism for 30 minutes.</Cell></Row>
+  <Row><Cell>buff_bane_poiton_desc</Cell><Cell></Cell><Cell>Reduces Health by 35 over 60 seconds.</Cell></Row>
+  <Row><Cell>kcr_bane_weak_desc</Cell><Cell></Cell><Cell>Reduces Health by 35 over 60 seconds.</Cell></Row>
+  <Row><Cell>ui_in_banePoison</Cell><Cell></Cell><Cell>Reduces Health by 35 over 60 seconds.</Cell></Row>
+  <Row><Cell>buff_bane_poiton_2_desc</Cell><Cell></Cell><Cell>Reduces Health by 50 over 50 seconds.</Cell></Row>
+  <Row><Cell>buff_bane_potion_2_desc</Cell><Cell></Cell><Cell>Reduces Health by 50 over 50 seconds.</Cell></Row>
+  <Row><Cell>ui_in_banePoison_2</Cell><Cell></Cell><Cell>Reduces Health by 50 over 50 seconds.</Cell></Row>
+  <Row><Cell>buff_bane_poiton_3_desc</Cell><Cell></Cell><Cell>Reduces Health by 65 over 40 seconds.</Cell></Row>
+  <Row><Cell>buff_bane_potion_3_desc</Cell><Cell></Cell><Cell>Reduces Health by 65 over 40 seconds.</Cell></Row>
+  <Row><Cell>ui_in_banePoison_3</Cell><Cell></Cell><Cell>Reduces Health by 65 over 40 seconds.</Cell></Row>
+  <Row><Cell>buff_bane_poiton_4_desc</Cell><Cell></Cell><Cell>Reduces Health by 80 over 30 seconds.</Cell></Row>
+  <Row><Cell>buff_bane_potion_4_desc</Cell><Cell></Cell><Cell>Reduces Health by 80 over 30 seconds.</Cell></Row>
+  <Row><Cell>ui_in_banePoison_4</Cell><Cell></Cell><Cell>Reduces Health by 80 over 30 seconds.</Cell></Row>
+  <Row><Cell>buff_perfume_shortStrong_desc</Cell><Cell></Cell><Cell>Increases Charisma by 2 for 30 min. If used with another perfume, decreases Charisma by 7.</Cell></Row>
+  <Row><Cell>ui_in_perfume_shortStrong</Cell><Cell></Cell><Cell>Increases Charisma by 2 for 30 min. If used with another perfume, decreases Charisma by 7.</Cell></Row>
+  <Row><Cell>buff_perfume_shortStrong_2_desc</Cell><Cell></Cell><Cell>Increases Charisma by 3 for 35 min. If used with another perfume, decreases Charisma by 7.</Cell></Row>
+  <Row><Cell>ui_in_perfume_shortStrong_medium</Cell><Cell></Cell><Cell>Increases Charisma by 3 for 35 min. If used with another perfume, decreases Charisma by 7.</Cell></Row>
+  <Row><Cell>buff_perfume_shortStrong_3_desc</Cell><Cell></Cell><Cell>Increases Charisma by 4 for 40 min. If used with another perfume, decreases Charisma by 7.</Cell></Row>
+  <Row><Cell>ui_in_perfume_shortStrong_high</Cell><Cell></Cell><Cell>Increases Charisma by 4 for 40 min. If used with another perfume, decreases Charisma by 7.</Cell></Row>
+  <Row><Cell>buff_perfume_shortStrong_4_desc</Cell><Cell></Cell><Cell>Increases Charisma by 5 for 45 min. If used with another perfume, decreases Charisma by 7.</Cell></Row>
+  <Row><Cell>ui_in_perfume_shortStrong_best</Cell><Cell></Cell><Cell>Increases Charisma by 5 for 45 min. If used with another perfume, decreases Charisma by 7.</Cell></Row>
+  <Row><Cell>buff_perfume_longWeak_desc</Cell><Cell></Cell><Cell>Increases Charisma by 1 for 35 min. If used with another perfume, decreases Charisma by 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_longWeak</Cell><Cell></Cell><Cell>Increases Charisma by 1 for 35 min. If used with another perfume, decreases Charisma by 5.</Cell></Row>
+  <Row><Cell>buff_perfume_longWeak_2_desc</Cell><Cell></Cell><Cell>Increases Charisma by 2 for 45 min. If used with another perfume, decreases Charisma by 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_longWeak_medium</Cell><Cell></Cell><Cell>Increases Charisma by 2 for 45 min. If used with another perfume, decreases Charisma by 5.</Cell></Row>
+  <Row><Cell>buff_perfume_longWeak_3_desc</Cell><Cell></Cell><Cell>Increases Charisma by 3 for 50 min. If used with another perfume, decreases Charisma by 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_longWeak_high</Cell><Cell></Cell><Cell>Increases Charisma by 3 for 50 min. If used with another perfume, decreases Charisma by 5.</Cell></Row>
+  <Row><Cell>buff_perfume_longWeak_4_desc</Cell><Cell></Cell><Cell>Increases Charisma by 4 for 60 min. If used with another perfume, decreases Charisma by 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_longWeak_best</Cell><Cell></Cell><Cell>Increases Charisma by 4 for 60 min. If used with another perfume, decreases Charisma by 5.</Cell></Row>
+  <Row><Cell>buff_morovyOblek_aetherOil_desc</Cell><Cell></Cell><Cell>Increases Vitality by 1 and decreases Charisma by 3 for 30 min. If used with other perfume, Charisma decreases by 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_morovyOblek_aetherOil</Cell><Cell></Cell><Cell>Increases Vitality by 1 and decreases Charisma by 3 for 30 min. If used with other perfume, Charisma decreases by 5.</Cell></Row>
+  <Row><Cell>buff_morovyOblek_aetherOil_2_desc</Cell><Cell></Cell><Cell>Increases Vitality by 2 and decreases Charisma by 2 for 45 min. If used with other perfume, Charisma decreases by 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_morovyOblek_aetherOil_medium</Cell><Cell></Cell><Cell>Increases Vitality by 2 and decreases Charisma by 2 for 45 min. If used with other perfume, Charisma decreases by 5.</Cell></Row>
+  <Row><Cell>buff_morovyOblek_aetherOil_3_desc</Cell><Cell></Cell><Cell>Increases Vitality by 3 and decreases Charisma by 1 for 75 min. If used with other perfume, Charisma decreases by 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_morovyOblek_aetherOil_high</Cell><Cell></Cell><Cell>Increases Vitality by 3 and decreases Charisma by 1 for 75 min. If used with other perfume, Charisma decreases by 5.</Cell></Row>
+  <Row><Cell>buff_morovyOblek_aetherOil_4_desc</Cell><Cell></Cell><Cell>Increases Vitality by 4 for 90 min. If used with other perfume, Charisma decreases by 5.</Cell></Row>
+  <Row><Cell>ui_in_perfume_morovyOblek_aetherOil_best</Cell><Cell></Cell><Cell>Increases Vitality by 4 for 90 min. If used with other perfume, Charisma decreases by 5.</Cell></Row>
+  <Row><Cell>ui_in_potion_bard</Cell><Cell></Cell><Cell>Increases Speech by 1 and experience gained by 3% for half a day.</Cell></Row>
+  <Row><Cell>ui_in_potion_bard_medium</Cell><Cell></Cell><Cell>Increases Speech by 2 and experience gained by 6% for a day. Increases reading speed.</Cell></Row>
+  <Row><Cell>ui_in_potion_bard_high</Cell><Cell></Cell><Cell>Increases Speech by 3 and experience gained by 9% for a day. Increases reading speed.</Cell></Row>
+  <Row><Cell>ui_in_potion_bard_best</Cell><Cell></Cell><Cell>Increases Speech by 5 and experience gained by 15% for two days. Increases reading speed.</Cell></Row>
+  <Row><Cell>recipe_potion_aesop_usage</Cell><Cell></Cell><Cell>Improves riding and dog-handling skills and makes animals less likely to notice you.</Cell></Row>
+  <Row><Cell>recipe_potion_bane_usage</Cell><Cell></Cell><Cell>Gradually depletes Health. Better quality increases damage and speeds up its effect.</Cell></Row>
+  <Row><Cell>recipe_potion_bard_usage</Cell><Cell></Cell><Cell>Improves Speech and increases experience gained. Higher quality also speeds up reading.</Cell></Row>
+  <Row><Cell>recipe_potion_nighthawk_usage</Cell><Cell></Cell><Cell>Improves night vision. Better quality also increases movement speed and slows Energy loss.</Cell></Row>
+  <Row><Cell>recipe_potion_hair_o_dog_usage</Cell><Cell></Cell><Cell>Reduces drunkenness. Better quality removes hangover and the highest quality temporarily suppresses the effects of alcoholism.</Cell></Row>
+  <Row><Cell>kcr_defeat_wakeup</Cell><Cell></Cell><Cell>You survived the fight. Several hours have passed. Check your belongings.</Cell></Row>
+  <Row><Cell>well_rested_desc</Cell><Cell></Cell><Cell>Stamina regenerates 10% faster for 24 hours after sufficient sleep in a good bed.</Cell></Row>
+  <Row><Cell>kcr_mentorship_name</Cell><Cell></Cell><Cell>Mentorship</Cell></Row>
+  <Row><Cell>kcr_mentorship_desc</Cell><Cell></Cell><Cell>You gain 5% more experience in the skills your mentor teaches for 24 hours.</Cell></Row>
+  <Row><Cell>ui_kcr_mentorship</Cell><Cell></Cell><Cell>Ask for guidance (+5% experience in taught skills for 24 hours)</Cell></Row>
+  <Row><Cell>ui_kcr_force_open</Cell><Cell></Cell><Cell>Force open</Cell></Row>
+  <Row><Cell>kcr_force_open_strength_10</Cell><Cell></Cell><Cell>Requires Strength 10.</Cell></Row>
+  <Row><Cell>kcr_force_open_strength_15</Cell><Cell></Cell><Cell>Requires Strength 15.</Cell></Row>
+  <Row><Cell>kcr_force_open_strength_22</Cell><Cell></Cell><Cell>Requires Strength 22.</Cell></Row>
+  <Row><Cell>kcr_force_open_stamina</Cell><Cell></Cell><Cell>Not enough Stamina.</Cell></Row>
+  <Row><Cell>kcr_force_open_success</Cell><Cell></Cell><Cell>You forced the lock open.</Cell></Row>
+  <Row><Cell>kcr_force_open_failure</Cell><Cell></Cell><Cell>The lock held.</Cell></Row>
+</Table>

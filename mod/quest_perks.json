@@ -1,0 +1,157 @@
+[
+  {
+    "quest": "Battle of the Frogs and Mice",
+    "graph": "trosecko/konecZabomysichValek/hibernovana_cast.xml",
+    "reward": "openCodexKroniky",
+    "triggers": ["triggersequence17.A"],
+    "perks": ["Townsman"]
+  },
+  {
+    "quest": "Miri Fajta",
+    "graph": "trosecko/kocovnickaCest/hib/quest_progress_script.xml",
+    "reward": "reward12",
+    "triggers": ["kocovnickaCest_questProgress.OnDone"],
+    "perks": ["Silver tongue"]
+  },
+  {
+    "quest": "Troubadours",
+    "graph": "trosecko/kejkliri.xml",
+    "triggers": ["kejkliriQuest.OnDone"],
+    "perks": ["Final offer"]
+  },
+  {
+    "quest": "Bad Blood",
+    "graph": "trosecko/korenarkaZachrana.xml",
+    "reward": "reward14",
+    "triggers": ["QuestProgressExpanded_NonRepeatable.ondone"],
+    "perks": ["Water of life","Wonders of Nature"]
+  },
+  {
+    "quest": "The Hermit",
+    "graph": "trosecko/poustevnik.xml",
+    "reward": "reward55",
+    "triggers": ["QuestProgressExpanded_NonRepeatable.ondone"],
+    "perks": ["Hardened steel"]
+  },
+  {
+    "quest": "Opus Magnum",
+    "graph": "trosecko/pracharna.xml",
+    "reward": "reward1",
+    "triggers": ["QuestProgress.OnDone"],
+    "perks": ["Wonders of Man","Gentle touch"]
+  },
+  {
+    "quest": "Lackey",
+    "graph": "trosecko/zranenyLovci.xml",
+    "triggers": ["hibernace.onquestcompleted_success"],
+    "perks": ["Sedlar","Kaminka"]
+  },
+  {
+    "quest": "Bird of Prey",
+    "graph": "trosecko/pytlakPtacek.xml",
+    "reward": "storyProgress",
+    "triggers": ["ActivityObjective.OnDone"],
+    "perks": ["Harvester","Wonders of Beasts"]
+  },
+  {
+    "quest": "The Best for Last",
+    "graph": "trosecko/fight_clubs/fightClubVelmistrTrosecka.xml",
+    "reward": "reward_microStoryProgressAchievementAndComboPerk",
+    "triggers": ["QuestProgressExpanded_NonRepeatable.ondone"],
+    "perks": ["No pain no gain"]
+  },
+  {
+    "quest": "Invaders",
+    "graph": "trosecko/kumaniNaTrosecku.xml",
+    "reward": "reward_sideStoryProgress",
+    "triggers": ["triggersequence19.B"],
+    "perks": ["Lehka hlava tvrdy zada"]
+  },
+  {
+    "quest": "The Finger of God",
+    "graph": "trosecko/nebakovObrana.xml",
+    "triggers": ["questProgressNebakovObrana.OnDone"],
+    "perks": ["Militia training","Thunderous blast"]
+  },
+  {
+    "quest": "Master Schindel's Toys",
+    "graph": "kutnohorsko/u66__andel_strazny.xml",
+    "triggers": ["state1.OnDone"],
+    "perks": ["Featherweight"]
+  },
+  {
+    "quest": "A Good Scrub",
+    "graph": "kutnohorsko/budovaniLazni.xml",
+    "reward": "reward12",
+    "triggers": ["budovaniLazniProgress.OnDone"],
+    "perks": ["Hardworking lad"]
+  },
+  {
+    "quest": "Ill Repute",
+    "graph": "kutnohorsko/sabotazLazni/hibernable.xml",
+    "reward": "storyProgress",
+    "triggers": ["sabotazLazni.OnDone"],
+    "perks": ["Frejir"]
+  },
+  {
+    "quest": "Primum Nil Nocere",
+    "graph": "kutnohorsko/leceniSuchdol/main_hibernable.xml",
+    "triggers": ["peterCuredNoStone.B","peterCuredHenryGetsStone.B"],
+    "perks": ["Thickblooded"]
+  },
+  {
+    "quest": "The Thunderstone",
+    "graph": "kutnohorsko/hromovyKamen.xml",
+    "triggers": ["hromovyKamen_state.OnDone"],
+    "perks": ["Art of preservation"]
+  },
+  {
+    "quest": "Feast for the Poor",
+    "graph": "kutnohorsko/hostinaProChude.xml",
+    "reward": "storyProgress",
+    "triggers": ["questProgress.OnDone"],
+    "perks": ["Masterchef"]
+  },
+  {
+    "quest": "The Thieves' Code",
+    "graph": "kutnohorsko/staryMistr.xml",
+    "reward": "storyProgress",
+    "triggers": ["triggersequence23.A"],
+    "perks": ["Just an ordinary man"]
+  },
+  {
+    "quest": "The Spark",
+    "graph": "kutnohorsko/traskave_poselstvi.xml",
+    "reward": "reward52",
+    "triggers": ["QuestProgressExpanded_NonRepeatable.ondone"],
+    "perks": ["Quick on hands","Thief Sight"]
+  },
+  {
+    "quest": "Ars Dimicatoria",
+    "graph": "kutnohorsko/sermiri.xml",
+    "reward": "storyProgressReward",
+    "triggers": ["QuestProgress.OnDone"],
+    "perks": ["Magister Dimicator"]
+  },
+  {
+    "quest": "Lost Honour",
+    "graph": "kutnohorsko/ztracenaCest.xml",
+    "reward": "reward_sideStoryProgress",
+    "triggers": ["ztracenaCest_state.OnDone"],
+    "perks": ["Knight in shining armor"]
+  },
+  {
+    "quest": "Spoils of War",
+    "graph": "kutnohorsko/spizovaciOddil.xml",
+    "reward": "reward12",
+    "triggers": ["QuestProgressExpanded_NonRepeatable.ondone"],
+    "perks": ["Steer"]
+  },
+  {
+    "quest": "Skeleton in the Closet",
+    "graph": "kutnohorsko/relikviarProCimburky.xml",
+    "reward": "reward49",
+    "triggers": ["h.ondone"],
+    "perks": ["Brute force","Brute force II"]
+  }
+]
